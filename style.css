@@ -1,0 +1,56 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.Header,.Title,.Footer  {
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.Header{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.links {
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    color: #E5E7EB;;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.Title{
+    display: flex;
+    justify-content: space-around;
+}
+
+/*
+.right-Title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-Title{
+    display: flex;
+    flex-direction: column;
+}
